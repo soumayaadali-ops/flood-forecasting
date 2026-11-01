@@ -1,0 +1,6 @@
+tr = pd.read_csv(sorted(glob.glob("data/raw/hubeau/*_Q_*.csv"))[-1])
+tr["t"] = pd.to_datetime(tr["date_obs"])
+ecarts = tr["t"].diff().dropna()
+print("\nTemps réel : pas le plus fréquent :", ecarts.mode()[0])
+print("Trous > 15 min :", (ecarts > pd.Timedelta(minutes=15)).sum())
+print("Plus long trou :", ecarts.max())

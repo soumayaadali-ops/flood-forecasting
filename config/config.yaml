@@ -5,9 +5,9 @@
   latitude: 45.192991
   grandeur: ["H", "Q"]
 
-periode:
-  debut: "2023-01-01"
-  fin: "2023-12-31"
+periode_elab:
+  debut: "2010-01-01"
+  fin: "2026-10-31"
 
 hubeau:
   base_url: "https://hubeau.eaufrance.fr/api/v2/hydrometrie"

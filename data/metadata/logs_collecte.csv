@@ -1,0 +1,4 @@
+date_collecte,station,type,grandeur,nb_lignes,nb_manquants,date_premiere_mesure,date_derniere_mesure,fichier
+2026-11-01T14:42:35,W141001001,temps_reel,H,5829,0,2026-10-02T14:25:00Z,2026-11-01T13:30:00Z,data/raw/hubeau/W141001001_H_20261101_144235.csv
+2026-11-01T14:42:44,W141001001,temps_reel,Q,5829,0,2026-10-02T14:25:00Z,2026-11-01T13:30:00Z,data/raw/hubeau/W141001001_Q_20261101_144244.csv
+2026-11-01T14:42:47,W141001001,journalier,QmnJ,6148,0,2010-01-01,2026-10-31,data/raw/hubeau/W141001001_QmnJ_20261101_144247.csv
