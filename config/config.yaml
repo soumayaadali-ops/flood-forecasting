@@ -1,5 +1,8 @@
 ﻿station:
-  code: "W1410010"
+  code: "W141001001"
+  nom: "L'Isère à Grenoble [Bastille]"
+  longitude: 5.724998
+  latitude: 45.192991
   grandeur: ["H", "Q"]
 
 periode:

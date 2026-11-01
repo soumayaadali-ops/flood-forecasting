@@ -1,0 +1,62 @@
+code_station,libelle_station,libelle_cours_eau,longitude_station,latitude_station
+V150401002,Le Guiers à Saint-Laurent-du-Pont,Le Guiers,5.736190085,45.388720154
+V151500001,Le Guiers Vif à Saint-Pierre-d'Entremont [Cirque de St-Même],Le Guiers Vif,5.891045007,45.399882816
+V151501001,Le Guiers Vif à Saint-Christophe-sur-Guiers [Pont Saint-Martin],Le Guiers Vif,5.782609679,45.442264099
+V161000501,L'Huert [Bras principal] aux Avenières,L'Huert,5.52152691,45.657139606
+V161000601,La Save [Bras principal] à Saint-Victor-de-Morestel,La Save,5.507237922,45.685584401
+V162000201,La Chogne [Bras principal] à Bouvesse-Quirieu,La Chogne,5.432813792,45.774020284
+V163002101,Le Fourron [Bras principal] à Montalieu-Vercieu,Le Fourron,5.407087557,45.813549194
+V164000201,Le ruisseau d'Amby [Bras principal] à Hières-sur-Amby,Ruisseau d'Amby,5.291580448,45.801989452
+V164000301,Le Girondan [Bras principal] à Saint-Romain-de-Jalionas,Le Girondan,5.219677089,45.757215328
+V172502001,L'Hien à Saint-Victor-de-Cessieu,L'Hien,5.397493652,45.543967957
+V173401001,La Bourbre à Bourgoin-Jallieu,La Bourbre,5.293805501,45.588716286
+V173501001,L'Agny à Nivolas-Vermelle,L'Agny,5.303361867,45.559017809
+V177401001,La Bourbre à Tignieu-Jameyzieu,La Bourbre,5.159141306,45.71526346
+V300911301,Le Rhône à Anthon,Le Rhône,5.161273442,45.794570562
+V321501001,La Vesonne à Estrablin [Pont de Bourgeat],La Vesonne,4.964114157,45.514089092
+V322542002,La Véga à Pont-Évêque,La Véga,4.903559355,45.533335717
+V333501001,La Sanne à Saint-Romain-de-Surieu,La Sanne,4.885991395,45.384491067
+V340431001,La Raille [Rival] à Brézins,La Raille,5.315852318,45.348061727
+V342431001,La Raille [Rival] à Beaufort,La Raille,5.118842237,45.335731747
+V360000301,La Galaure à Roybon,La Galaure,5.188340061,45.258562873
+W114402001,Le Bréda à Pontcharra,Le Bréda,6.021500689,45.435260361
+W130001001,L'Isère à Barraux [La Gache] - EDF,L'Isère,6.0034866,45.43468114
+W130001002,L'Isère à Barraux [La Gache] - DREAL,L'Isère,6.004754652,45.434935514
+W131001001,L'Isère au Cheylas - EDF,L'Isère,5.980778249,45.366623749
+W131001002,L'Isère au Cheylas - DREAL,L'Isère,5.9806506,45.366627147
+W140000101,L'Isère à Crolles - DREAL,L'Isère,5.898879238,45.265324754
+W140000102,L'Isère à Crolles - SyMBHI,L'Isère,5.89887877,45.265315756
+W141001001,L'Isère à Grenoble [Bastille],L'Isère,5.724998279,45.192991225
+W141001201,Le ruisseau du Doménon à Domène,Ruisseau du Doménon,5.837266951,45.202204393
+W141001203,Le ruisseau du Doménon à Domène - Station vitesse,Ruisseau du Doménon,5.837279679,45.202204069
+W222000101,Le Drac à Corps [Le Sautet] - EDF,Le Drac,5.909317491,44.817547824
+W231401001,La Bonne à Entraigues [Pont Battant],La Bonne,5.94445407,44.900346848
+W233521001,La Roizonne à la Valette [La Rochette],La Roizonne,5.86745355,44.94987782
+W240501001,La Jonche à la Mure,La Jonche,5.782881587,44.913886015
+W271000101,La Romanche à Mizoën [Chambon amont] - EDF,La Romanche,6.182965878,45.038608392
+W271000103,La Romanche à Mizoën [Chambon amont] - EDF,La Romanche,6.182965878,45.038608392
+W273000102,Le Vénéon à Saint-Christophe-en-Oisans [Les Etages] - DREAL,Le Vénéon,6.251979618,44.937353403
+W274601201,La Romanche au Bourg-d'Oisans [Pont de la Romanche] - DREAL,La Romanche,6.036767734,45.058407114
+W274601202,La Romanche au Bourg-d'Oisans [Pont de la Romanche] - Vitesse,La Romanche,6.036741857,45.058398809
+W274601301,La Romanche au Bourg-d'Oisans [Pont Rouge] - EDF,La Romanche,6.013249773,45.115541916
+W274601302,La Romanche au Bourg-d'Oisans [Pont Rouge] - DREAL,La Romanche,6.013249773,45.115541916
+W275000201,L'Eau d'Olle à Allemond [EDF - La Pernière - QNR],L'Eau d'Olle,6.019754014,45.120510959
+W275000301,L'Eau d'Olle à Allemond [La Pernière] - EDF,L'Eau d'Olle,6.019666027,45.120531364
+W275000302,L'Eau d'Olle à Allemond [La Pernière] - DREAL,L'Eau d'Olle,6.019666027,45.120531364
+W276721001,[La Duy] à Vizille,,5.774925826,45.066734899
+W276721102,La Romanche à Livet-et-Gavet [Champeau] - DREAL,La Romanche,5.977490688,45.117701215
+W276721401,La Romanche à Notre-Dame-de-Mésage,La Romanche,5.76502408,45.077062718
+W280402001,La Gresse à Gresse-en-Vercors [Pont Jacquet],La Gresse,5.570569584,44.926676779
+W283201001,Le Drac au Pont-de-Claix,Le Drac,5.697006877,45.119740188
+W283201002,Le Drac au Pont-de-Claix - rive droite,Le Drac,5.697006877,45.119740188
+W283201003,Le Drac au Pont-de-Claix - débit,Le Drac,5.697006877,45.119740188
+W283201101,Le Drac à Fontaine - EDF,Le Drac,5.692625339,45.203110548
+W283201102,Le Drac à Fontaine - DREAL,Le Drac,5.692676255,45.20310932
+W320001001,L'Isère à Saint-Gervais [Le Port] - EDF,L'Isère,5.465636851,45.206804092
+W320001002,L'Isère à Saint-Gervais [Le Port] - DREAL,L'Isère,5.465689765,45.206847967
+W320001201,L'Isère à Saint-Gervais [QNR Le Port - EDF],L'Isère,5.465636851,45.206804092
+W322000201,Le Vézy à Têche,Le Vézy,5.388899514,45.187497839
+W331501001,Le Méaudret à Méaudre,Le Méaudret,5.530962691,45.112138113
+W333521201,La Vernaisson à Pont-en-Royans - EDF,La Vernaisson,5.342892183,45.05898582
+W334000101,La Bourne à Saint-Just-de-Claix [Pont de Manne] - EDF,La Bourne,5.280429976,45.061264043
+W334000102,La Bourne à Saint-Just-de-Claix [Pont de Manne] - DREAL,La Bourne,5.280429976,45.061264043
