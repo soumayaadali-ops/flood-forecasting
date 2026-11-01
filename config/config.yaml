@@ -1,0 +1,21 @@
+﻿station:
+  code: "W1410010"
+  grandeur: ["H", "Q"]
+
+periode:
+  debut: "2023-01-01"
+  fin: "2023-12-31"
+
+hubeau:
+  base_url: "https://hubeau.eaufrance.fr/api/v2/hydrometrie"
+  taille_page: 20000
+
+satellite:
+  capteur: "sentinel-2-l2a"
+  nuages_max: 30
+
+chemins:
+  raw_hubeau: "data/raw/hubeau"
+  raw_hydrosheds: "data/raw/hydrosheds"
+  raw_sentinel: "data/raw/sentinel"
+  logs: "data/metadata/logs_collecte.csv"
