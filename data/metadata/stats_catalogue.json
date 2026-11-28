@@ -1,15 +1,16 @@
 {
   "S1": {
-    "jours_avec_acquisition": 2002,
-    "jours_utilisables": 1546,
-    "part_utilisable": 0.772,
+    "jours_avec_acquisition": 2078,
+    "jours_utilisables": 1584,
+    "part_utilisable": 0.762,
     "ecart_median_jours": 1.0,
-    "ecart_moyen_jours": 2.7,
-    "ecart_max_jours": 19.0,
-    "premiere_date": "2015-07-01",
+    "ecart_moyen_jours": 2.8,
+    "ecart_max_jours": 24.0,
+    "premiere_date": "2014-10-10",
     "derniere_date": "2026-10-31",
     "utilisables_par_an": {
-      "2015": 35,
+      "2014": 8,
+      "2015": 65,
       "2016": 111,
       "2017": 169,
       "2018": 170,
@@ -50,7 +51,7 @@
     "nuages_max": 30.0,
     "couverture_min": 0.8,
     "periode": [
-      "2015-07-01",
+      "2014-10-01",
       "2026-10-31"
     ]
   }

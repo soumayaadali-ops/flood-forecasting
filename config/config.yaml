@@ -31,4 +31,4 @@ satellite:
   debut: "2014-10-01"
   fin: "2026-10-31"
   nuages_max: 30
-  couverture_min: 0.8  
+  couverture_min: 0.8 
