@@ -28,7 +28,7 @@ geo:
   sortie: "data/interim/geo"
 satellite:
   capteurs: ["S2", "S1"]
-  debut: "2015-07-01"
+  debut: "2014-10-01"
   fin: "2026-10-31"
   nuages_max: 30
   couverture_min: 0.8  

@@ -1,0 +1,57 @@
+{
+  "S1": {
+    "jours_avec_acquisition": 2002,
+    "jours_utilisables": 1546,
+    "part_utilisable": 0.772,
+    "ecart_median_jours": 1.0,
+    "ecart_moyen_jours": 2.7,
+    "ecart_max_jours": 19.0,
+    "premiere_date": "2015-07-01",
+    "derniere_date": "2026-10-31",
+    "utilisables_par_an": {
+      "2015": 35,
+      "2016": 111,
+      "2017": 169,
+      "2018": 170,
+      "2019": 172,
+      "2020": 168,
+      "2021": 168,
+      "2022": 88,
+      "2023": 87,
+      "2024": 73,
+      "2025": 154,
+      "2026": 151
+    }
+  },
+  "S2": {
+    "jours_avec_acquisition": 1364,
+    "jours_utilisables": 297,
+    "part_utilisable": 0.218,
+    "ecart_median_jours": 9.0,
+    "ecart_moyen_jours": 12.3,
+    "ecart_max_jours": 150.0,
+    "premiere_date": "2016-11-01",
+    "derniere_date": "2026-10-30",
+    "utilisables_par_an": {
+      "2016": 4,
+      "2017": 6,
+      "2018": 21,
+      "2019": 31,
+      "2020": 29,
+      "2021": 30,
+      "2022": 36,
+      "2023": 28,
+      "2024": 24,
+      "2025": 43,
+      "2026": 45
+    }
+  },
+  "parametres": {
+    "nuages_max": 30.0,
+    "couverture_min": 0.8,
+    "periode": [
+      "2015-07-01",
+      "2026-10-31"
+    ]
+  }
+}
