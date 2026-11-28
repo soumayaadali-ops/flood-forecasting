@@ -22,3 +22,13 @@ chemins:
   raw_hydrosheds: "data/raw/hydrosheds"
   raw_sentinel: "data/raw/sentinel"
   logs: "data/metadata/logs_collecte.csv"
+geo:
+  niveau_hybas: 8
+  racine: "data/raw/hydrosheds"
+  sortie: "data/interim/geo"
+satellite:
+  capteurs: ["S2", "S1"]
+  debut: "2015-07-01"
+  fin: "2026-10-31"
+  nuages_max: 30
+  couverture_min: 0.8  
