@@ -32,3 +32,7 @@ satellite:
   fin: "2026-10-31"
   nuages_max: 30
   couverture_min: 0.8 
+meteo:
+  debut: "2010-01-01"
+  fin: "2026-10-31"
+  pas_grille_deg: 0.15  
