@@ -2,7 +2,7 @@
 
 | Source | Contenu | Volume | Licence |
 |---|---|---|---|
-| Hub'Eau (hydrométrie) | Débit moyen journalier 2010-2026 ; H et Q à 5 min sur 30 jours | 6148 jours ; 5829 lignes à 5 min | à vérifier |
+| Hub'Eau (hydrométrie) | Débit moyen journalier 2010-2026 ; H et Q à 5 min sur 30 jours | 6148 jours ; 8 590 lignes (collecte du 29/11/2026) | à vérifier |
 | HydroSHEDS | Bassin versant (niveau 8) et réseau | 5816 km2, 417 tronçons | à vérifier |
 | Open-Meteo (archive) | Pluie, neige, température (réanalyse) | 30 points de grille, 6148 jours | à vérifier |
 | Sentinel-1 / 2 (catalogue STAC) | Métadonnées de scènes 2014-2026 | 10104 scènes, 3442 jours | à vérifier |
