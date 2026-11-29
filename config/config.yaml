@@ -45,4 +45,4 @@ dataset:
 qualite:
   max_part_manquante_meteo: 0.01
   q_min: 0
-  q_max: 3000  
+  q_max: 3000
