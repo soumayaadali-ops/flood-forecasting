@@ -1,10 +1,10 @@
 {
-  "genere": "2026-11-29T23:06:13",
+  "genere": "2026-11-29T23:13:22",
   "fichiers": {
     "data/processed/dataset_jour.csv": {
       "sha256": "34572c9804580c2647effcde991235aa2aed95be9053ed2dd74a4df266f217a9",
       "octets": 601622,
-      "modifie": "2026-11-29T23:06:12"
+      "modifie": "2026-11-29T23:13:22"
     },
     "data/interim/meteo_bassin_jour.csv": {
       "sha256": "52efc83996eee2d2e9cf20c4edb89b2d02c92c559cc7f628ff8823ac26268839",
@@ -26,15 +26,30 @@
       "octets": 1001722,
       "modifie": "2026-11-01T14:42:35"
     },
+    "data\\raw\\hubeau\\W141001001_H_20261129_231315.csv": {
+      "sha256": "988795338bdb39b1d0b3df1dee2411c7575386099fb9a96bb80447338875d033",
+      "octets": 1467937,
+      "modifie": "2026-11-29T23:13:15"
+    },
     "data\\raw\\hubeau\\W141001001_Q_20261101_144244.csv": {
       "sha256": "90ad706eed63ced18758dbb72f6135c224f93cfa606d290f08b5e88acf3a2bfd",
       "octets": 1014896,
       "modifie": "2026-11-01T14:42:44"
     },
+    "data\\raw\\hubeau\\W141001001_Q_20261129_231318.csv": {
+      "sha256": "bffb1fbe077a897bd1229f63b13696f934c1ac7334f250e90e0352ad9ac2ff5c",
+      "octets": 1493808,
+      "modifie": "2026-11-29T23:13:18"
+    },
     "data\\raw\\hubeau\\W141001001_QmnJ_20261101_144247.csv": {
       "sha256": "ce2c973e24c334ce3b23e394364cfb08cc9e43b086d594268f4ac403cdeef039",
       "octets": 837035,
       "modifie": "2026-11-01T14:42:47"
+    },
+    "data\\raw\\hubeau\\W141001001_QmnJ_20261129_231321.csv": {
+      "sha256": "20dc68cb441d22f373062472ff1853b89a63e7f50682514820c4b8a0276441da",
+      "octets": 837059,
+      "modifie": "2026-11-29T23:13:21"
     }
   }
 }

@@ -1,6 +1,7 @@
-import yaml
 import logging
 from pathlib import Path
+
+import yaml
 
 
 def charger_config(chemin="config/config.yaml"):

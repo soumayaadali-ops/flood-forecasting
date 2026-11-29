@@ -1,6 +1,8 @@
 ﻿import sys
-import requests
+
 import pandas as pd
+import requests
+
 from utils import charger_config, creer_dossier
 
 
