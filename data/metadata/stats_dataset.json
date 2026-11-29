@@ -1,0 +1,14 @@
+{
+  "lignes": 6139,
+  "par_split": {
+    "train": 4015,
+    "test": 1397,
+    "val": 727
+  },
+  "manquants": {
+    "tau_s1": 1749,
+    "tau_s2": 2497
+  },
+  "part_image_valide_s1": 0.712,
+  "part_image_valide_s2": 0.427
+}

@@ -36,3 +36,13 @@ meteo:
   debut: "2010-01-01"
   fin: "2026-10-31"
   pas_grille_deg: 0.15  
+dataset:
+  tau_max: 15
+  horizons: [1, 2, 3]
+  train_fin: "2020-12-31"
+  val_fin: "2022-12-31"
+
+qualite:
+  max_part_manquante_meteo: 0.01
+  q_min: 0
+  q_max: 3000  
