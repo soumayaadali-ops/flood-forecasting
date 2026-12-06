@@ -63,3 +63,43 @@ modalités (masque et âge des images, causalité), et d'absence de fuite entre 
 - La CI exécute les tests sur l'échantillon, sans relancer la collecte.
 - La hauteur d'eau n'est disponible que sur 30 jours (API temps réel) ; la cible est le débit à +1, +2 et +3 jours.
 - Voir `DATA_CARD.md` pour les sources, les volumes et les biais.
+
+## Tâche 4 : modèles multimodaux (débit + météo)
+
+### Installation supplémentaire
+
+```powershell
+python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+python -m pip install pandas numpy pyyaml pytest ruff mlflow matplotlib
+```
+
+Placer `dataset_jour.csv` dans `data/processed/` (non versionné).
+
+### Lancement
+
+| Commande | Rôle |
+|---|---|
+| `python src\train.py --fumee` | Vérification rapide (1 époque) |
+| `python src\train.py` | Entraînement complet (4 modèles x 3 graines) |
+| `python src\evaluate.py` | Évaluation sur le test et tableau comparatif |
+| `python src\plots.py` | Courbes d'apprentissage et crue de 2023 |
+| `python src\pipeline.py` | Pipeline complet (inclut entraînement et évaluation) |
+
+### Suivi des expériences (MLflow)
+
+```powershell
+python -m mlflow ui --backend-store-uri sqlite:///mlflow.db
+```
+Ouvrir http://127.0.0.1:5000 : paramètres, commit Git, empreinte des données, métriques par époque.
+
+### Résultats
+
+- `reports/metrics.json` : métriques par modèle, graine et horizon
+- `reports/results_table.md` : tableau comparatif (moyenne ± écart-type sur 3 graines)
+- `reports/plots/` : figures du rapport
+
+### Tests
+
+```powershell
+python -m pytest tests -q
+```
