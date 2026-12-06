@@ -21,7 +21,7 @@ Cibles : débit à +1, +2 et +3 jours. Images : âge de la dernière image utili
 - Météo : réanalyse, pas des pluviomètres ; moyenne simple de 30 points, sans pondération par l'altitude.
 - Sentinel-2 : 21,8 % de jours utilisables ; nuages de la scène entière, pas du bassin.
 - Sentinel-1 : catalogue seulement, sans filtre d'orbite ni correction du relief.
-- Environ 7 crues majeures (seuil 650 m3/s) ; 4 ont une image radar récente ; 2010 et 2013 n'ont aucune image.
+-  Environ 7 crues majeures (seuil 650 m3/s) ; 5 ont une image radar récente (mai 2015, janvier 2018 et trois épisodes de nov.-déc. 2023) ; 2010 et 2013 n'ont aucune image.
 - Absence d'image avant octobre 2014 (S1) et novembre 2016 (S2) : marquée par un masque à 0.
 
 ## Prétraitements
