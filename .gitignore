@@ -6,3 +6,6 @@ data/processed/
 *.tif
 *.zip
 .ipynb_checkpoints/
+mlflow.db
+mlruns/
+models/*.pt

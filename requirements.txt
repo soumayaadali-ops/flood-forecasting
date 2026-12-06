@@ -9,3 +9,5 @@ pystac-client
 odc-stac
 planetary-computer
 matplotlib
+torch
+mlflow

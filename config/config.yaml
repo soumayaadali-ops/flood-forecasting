@@ -13,9 +13,7 @@ hubeau:
   base_url: "https://hubeau.eaufrance.fr/api/v2/hydrometrie"
   taille_page: 20000
 
-satellite:
-  capteur: "sentinel-2-l2a"
-  nuages_max: 30
+
 
 chemins:
   raw_hubeau: "data/raw/hubeau"
@@ -46,3 +44,29 @@ qualite:
   max_part_manquante_meteo: 0.01
   q_min: 0
   q_max: 3000
+
+train:
+  fenetre: 30
+  batch: 64
+  epochs: 40
+  lr_encodeurs: 0.003
+  lr_fusion: 0.003
+  weight_decay: 0.0001
+  clip: 1.0
+  patience: 8
+  seeds: [0, 1, 2]
+  quantile_crue: 0.95
+  alpha_crue: 3.0
+  huber_delta: 0.1
+  auteur: "souma"
+  mlflow_uri: "sqlite:///mlflow.db"
+
+model:
+  d: 32
+  dropout: 0.1
+  experiences:
+    persistance: {}
+    unimodal_debit: {type: unimodal_debit}
+    unimodal_meteo: {type: unimodal_meteo}
+    fusion_simple: {type: fusion_simple, modality_dropout: 0.0, lambda_aux: 0.0}
+    fusion_retenue: {type: fusion_retenue, modality_dropout: 0.2, lambda_aux: 0.3}

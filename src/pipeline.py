@@ -39,20 +39,30 @@ ETAPES = [
      "outs": ["data/processed/dataset_jour.csv"]},
     {"nom": "validation", "cmd": [PY, "-m", "pytest", "tests", "-q"],
      "deps": ["tests", "src/fusion.py", "data/processed/dataset_jour.csv"],
-     "params": ["dataset", "qualite"],
+     "params": ["dataset", "qualite", "train", "model"],
      "outs": []},
-    # A venir (taches suivantes) : extract_features, build_windows, train, evaluate (MLflow)
+    {"nom": "train", "cmd": [PY, "src/train.py"],
+     "deps": ["src/train.py", "src/entrainement.py", "src/metrics.py", "src/tracabilite.py", "src/models",
+              "src/dataio", "data/processed/dataset_jour.csv"],
+     "params": ["train", "model", "dataset"],
+     "outs": ["models/runs.json"]},
+    {"nom": "evaluate", "cmd": [PY, "src/evaluate.py"],
+     "deps": ["src/evaluate.py", "src/metrics.py", "src/entrainement.py", "src/models", "models/runs.json",
+              "data/processed/dataset_jour.csv"],
+     "params": ["train", "model", "dataset"],
+     "outs": ["reports/metrics.json"]},
 ]
 
 DONNEES_CLES = ["data/processed/dataset_jour.csv", "data/interim/meteo_bassin_jour.csv",
                 "data/metadata/catalogue_sentinel_jours.csv", "data/interim/geo/bassin.geojson"]
-DOSSIERS_SAUVEGARDE = ["data/raw/hubeau", "data/raw/meteo", "data/interim", "data/processed", "data/metadata"]
+DOSSIERS_SAUVEGARDE = ["data/raw/hubeau", "data/raw/meteo", "data/interim", "data/processed", "data/metadata",
+                       "models", "reports"]
 
 
 def sha_fichier(p, complet=True):
     p = Path(p)
     if not complet and p.stat().st_size > SEUIL_CONTENU:
-        return "taille:%d" % p.stat().st_size
+        return f"taille:{p.stat().st_size}"
     h = hashlib.sha256()
     with open(p, "rb") as f:
         for bloc in iter(lambda: f.read(1 << 20), b""):
@@ -163,7 +173,7 @@ def main():
             log.info("[%s] a jour : ignoree", nom)
             continue
         log.info("[%s] execution...", nom)
-        r = subprocess.run(e["cmd"])
+        r = subprocess.run(e["cmd"], check=False)
         if r.returncode != 0:
             log.error("[%s] ECHEC (code %d) : pipeline arrete", nom, r.returncode)
             sys.exit(1)
