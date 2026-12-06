@@ -113,7 +113,7 @@
       "rmse_crue_moy_sans_debit": null,
       "n_graines": 3,
       "n_params": 5923,
-      "temps_epoque_s": 0.7822066403628304
+      "temps_epoque_s": 0.7463412230692471
     },
     "unimodal_meteo": {
       "rmse_moy": {
@@ -168,7 +168,7 @@
       "rmse_crue_moy_sans_debit": null,
       "n_graines": 3,
       "n_params": 5827,
-      "temps_epoque_s": 0.7225026062201193
+      "temps_epoque_s": 0.7180290926130727
     },
     "fusion_simple": {
       "rmse_moy": {
@@ -239,7 +239,7 @@
       },
       "n_graines": 3,
       "n_params": 12739,
-      "temps_epoque_s": 1.404535250185955
+      "temps_epoque_s": 1.5970969936797712
     },
     "fusion_retenue": {
       "rmse_moy": {
@@ -314,7 +314,7 @@
       },
       "n_graines": 3,
       "n_params": 15049,
-      "temps_epoque_s": 1.7339945439245774
+      "temps_epoque_s": 1.577293959266143
     }
   }
 }
